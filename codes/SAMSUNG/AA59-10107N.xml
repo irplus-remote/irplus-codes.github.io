@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<irplus>
+  <device manufacturer="Samsung" model="AA59-10107N" columns="12" format="WINLIRC_RC5" bits="13" pre-bits="13" toggle-bit-pos="2" one-pulse="929" one-space="862" zero-pulse="929" zero-space="862" gap-pulse="1" gap-space="111979" repeat="2">
+    <button label="Power" span="6" backgroundColor="FFC84334">0x100C</button>
+    <button label="Mute" span="6">0x100D</button>
+    <button label="TV" span="4">0x103F</button>
+    <button label="AV / Video" span="4">0x1038</button>
+    <button label="Menu" span="4">0x0012</button>
+    <button label="1" span="4">0x1001</button>
+    <button label="2" span="4">0x1002</button>
+    <button label="3" span="4">0x1003</button>
+    <button label="4" span="4">0x1004</button>
+    <button label="5" span="4">0x1005</button>
+    <button label="6" span="4">0x1006</button>
+    <button label="7" span="4">0x1007</button>
+    <button label="8" span="4">0x1008</button>
+    <button label="9" span="4">0x1009</button>
+    <button label="-/--" span="4">0x100A</button>
+    <button label="0" span="4">0x1000</button>
+    <button label="Display" span="4">0x100F</button>
+    <button label="VOL +" span="6">0x0016</button>
+    <button label="CH +" span="6">0x0010</button>
+    <button label="VOL −" span="6">0x0015</button>
+    <button label="CH −" span="6">0x0011</button>
+    <button label="P.STD" span="4">0x100E</button>
+    <button label="P.Size" span="4">0x1016</button>
+    <button label="Sleep" span="4">0x1026</button>
+  </device>
+</irplus>
